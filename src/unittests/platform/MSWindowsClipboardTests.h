@@ -29,7 +29,9 @@ private Q_SLOTS:
   void getNonEmptyText();
   void isOwnedByDeskflow();
   void normalisesMalformedMacBitmap();
-  void preservesHealthyMacV5Bitmap();
+  void preservesNonStandardMaskV5Bitmap();
+  void normalisesMacV5Bitmap_data();
+  void normalisesMacV5Bitmap();
 
 private:
   Log m_log;
